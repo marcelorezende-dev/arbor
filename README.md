@@ -6,4 +6,6 @@ Created and developed by Marcelo Rezende, FAO Forestry.
 
 **Funding.** Arbor is currently funded by the Dryland Sustainable Landscapes Impact Program (GEF-7 DSL-IP) of the Global Environment Facility (GEF), and partially funded by the Food Systems, Land Use and Restoration Impact Program (GEF-7 FOLUR-IP).
 
+**Copyright.** © FAO, 2026.
+
 This repository holds only content cleared for the public. Internal documentation is kept in a separate private repository.
