@@ -9,3 +9,5 @@ Created and developed by Marcelo Rezende, FAO Forestry.
 **Copyright.** © FAO, 2026.
 
 This repository holds only content cleared for the public. Internal documentation is kept in a separate private repository.
+
+**Related.** Arbor draws on the ILAM land monitoring work (Open Foris Collect Earth, LDN and SDG 15.3.1), kept in the private repository [ilam](https://github.com/marcelorezende-dev/ilam).
