@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ILAM Module 1: broad landscape assessment with Earth Map</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a33;--mut:#5a6a75;--line:#dfe5ea;--card:#fff;--bg:#f4f6f8;--green:#0F6E56;--dk:#085041;--blue:#1F5C99;--lime:#7C9A3E;--gold:#C98B3A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 Poppins,"Segoe UI",Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 22px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+header b{font-size:24px;font-weight:600;color:var(--dk)}header span{font-size:13px;color:var(--mut)}
+main{max-width:1060px;margin:0 auto;padding:22px}
+a{color:var(--blue)}.back{font-size:13px}
+.badge{display:inline-block;background:#FCEFD3;color:#7a5a00;border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600;margin-left:8px}
+.kick{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--blue);margin:14px 0 0}
+h1{font-size:28px;line-height:1.2;color:var(--dk);margin:4px 0 6px;font-weight:600}
+.lead{font-size:15px;color:#33444f;max-width:820px;margin:0}
+h2{font-size:17px;color:var(--dk);margin:0 0 8px;font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;counter-reset:s}
+.steps div{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:12px 14px;background:#fff;min-width:0}
+.steps div::before{counter-increment:s;content:counter(s);display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;font-weight:600;font-size:13px;align-items:center;justify-content:center;margin-bottom:6px}
+.steps b{display:block;font-weight:600;font-size:14px}.steps span{font-size:12.5px;color:#33444f}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+ul{margin:4px 0 0;padding-left:20px}li{margin:4px 0}
+.tool{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-left:6px solid var(--green)}
+.tool a.btn{flex:none;font-weight:600;font-size:13px;padding:9px 18px;border-radius:999px;background:var(--green);color:#fff;text-decoration:none}
+.q{background:#EAF6EF;border:1px solid #cfe5d8;border-radius:10px;padding:12px 14px;font-size:13.5px}
+.note{font-size:12px;color:var(--mut);margin-top:16px}
+</style></head><body>
+<header><b>Arbor</b><span>an Open Foris solution · knowledge assistant for dryland forests</span></header>
+<main>
+<a class="back" href="index.html">&larr; Back to the Forester Toolkit</a>
+<p class="kick">ILAM Module 1 · technical page <span class="badge">Draft, not cleared</span></p>
+<h1>Broad landscape assessment with Earth Map</h1>
+<p class="lead">The first look at a landscape: a wall-to-wall view from remote sensing, made before anyone goes into the landscape with stakeholders. It shows where land is changing and where to look more closely.</p>
+
+<div class="box"><h2>The question it answers</h2>
+<div class="q">Across the whole landscape, where is the land degrading, stable or improving, and which areas should the work on the ground start with?</div></div>
+
+<div class="box"><h2>How it is done</h2>
+<div class="steps">
+<div><b>Set the area</b><span>Define the landscape or area of interest in the country's Earth Map space.</span></div>
+<div><b>Read the indicators</b><span>Look at land degradation indicators across the whole area: land productivity, land cover, fire.</span></div>
+<div><b>Find the priority areas</b><span>Use the layers and statistics to identify and rank areas for intervention.</span></div>
+<div><b>Take it to the people</b><span>Bring the maps to the stakeholders. The later ILAM modules check and deepen the picture on the ground.</span></div>
+</div></div>
+
+<div class="two">
+<div class="box"><h2>What the programme built</h2><ul>
+<li>A dedicated Earth Map space for every DSL-IP country, with user spaces to identify and prioritize intervention areas.</li>
+<li>Land productivity layers for all countries: trajectory, state and land productivity dynamics, computed over moving 16-year windows.</li>
+<li>Training on monitoring fire occurrence, fire trend and burned area.</li>
+<li>A coastal and mangrove landform class, added to the landform map used in Earth Map.</li></ul></div>
+<div class="box"><h2>How it connects</h2><ul>
+<li><b style="font-weight:600">Flagship indicator.</b> Land productivity is one of the three sub-indicators of SDG 15.3.1.</li>
+<li><b style="font-weight:600">Like for like.</b> Landforms and land types are what allow gains and losses to be compared within the same type of land.</li>
+<li><b style="font-weight:600">Module 2.</b> Collect Earth plot sampling tests on samples what Module 1 shows wall to wall.</li>
+<li><b style="font-weight:600">Module 7.</b> The priority areas feed land use planning.</li></ul></div>
+</div>
+
+<div class="box tool"><div style="flex:1 1 320px;min-width:0"><h2 style="margin-bottom:2px">Related Tool: Earth Map</h2><span style="font-size:13px;color:#33444f">An Open Foris tool giving access to global environmental data for decision-making. Module 1 is built on it.</span></div><a class="btn" href="https://www.openforis.org/earth-map/" target="_blank" rel="noopener noreferrer">Open Earth Map on Open Foris</a></div>
+
+<div class="box"><h2>What is not here yet</h2><ul>
+<li>The technical report for Module 1 is in preparation; Arbor has not read it. This page is written from the programme officer's notes and the ILAM tracker of 6 December 2026.</li>
+<li>No country result is shown. Results will be added with their source, period and method.</li>
+<li>The moving-window method needs its own description and reference before it is presented as a recommended tool.</li></ul></div>
+
+<p class="note">Drafted by Arbor, the artificial intelligence (AI) knowledge assistant of the Dryland Forest Support Accelerator, under the guidance of Marcelo Rezende, FAO. A mock-up for discussion: not an official FAO product and not cleared.</p>
+</main>
+</body></html>
